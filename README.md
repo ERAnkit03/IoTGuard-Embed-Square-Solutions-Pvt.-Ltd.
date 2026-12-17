@@ -386,12 +386,3 @@ IoTGuard/
 
 *The structure above is a suggested overview based on the setup
 commands; adjust names to match the actual repository.*
-
-------------------------------------------------------------------------
-
-## 📌 Project status
-
-**Prototype / research project** --- demonstrates an end-to-end
-predictive-maintenance workflow using synthetic sensor data. Model
-performance and operational reliability still need validation with real
-equipment data before production use.
