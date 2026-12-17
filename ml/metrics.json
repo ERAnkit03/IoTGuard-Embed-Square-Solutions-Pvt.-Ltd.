@@ -1,0 +1,14 @@
+{
+  "horizon": "24h",
+  "prob_mae": 0.030293721705675125,
+  "anomaly_prob_mae": 0.1289374679327011,
+  "value_rmse": {
+    "vibration": 1.7740000486373901,
+    "temperature": 1.3489999771118164,
+    "pressure": 1.4889999628067017
+  },
+  "precision": 0.9897629310344828,
+  "recall": 0.9143852663016426,
+  "threshold": 0.3,
+  "latency_ms_per_window": 0.21516285488124248
+}
